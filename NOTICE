@@ -1,0 +1,63 @@
+A7C Look Lab
+Copyright 2026 A7C Look Lab contributors
+
+本仓库的原创脚本与文档采用 PolyForm Noncommercial License 1.0.0，
+完整条款见 LICENSE。仅限非商业用途。
+
+Required Notice: Copyright 2026 a7c-look-v3 contributors.
+Required Notice: Copyright 2026 A6400 Extra-Menu contributors.
+Required Notice: Copyright (c) 2026 dino2048.
+Required Notice: Copyright 2026 Sony a7C (ILCE-7C) Open Plugin Project Contributors.
+
+本仓库使用、参考或分发以下上游组件。各组件版权与许可归原作者所有，
+完整边界见 THIRD_PARTY_NOTICES.md：
+
+- harrisonzhenghanyu-web/a7c-look-picker
+  https://github.com/harrisonzhenghanyu-web/a7c-look-picker
+  PolyForm Noncommercial 1.0.0
+  取用：v3 loader、浮层、原版 18 档数据、部署与注入工具基础。
+
+- PCIEARIA/A6400-Extra-Menu
+  https://github.com/PCIEARIA/A6400-Extra-Menu
+  PolyForm Noncommercial 1.0.0
+  取用：经 a7c-look-picker 间接使用的 RAM loader / payload 机制。
+
+- huannanfeng/a7c-203-look-kit
+  https://github.com/huannanfeng/a7c-203-look-kit
+  MIT（原创代码）；第三方数据与索尼固件衍生物另有声明。
+  取用：zvc_fl4_203.ko、FW 2.02 payload/hook 与注入工具基础。
+
+- dino2048/ZV-E10-Custom-LUT
+  https://github.com/dino2048/ZV-E10-Custom-LUT
+  当前项目代码 GPL-3.0；早期 zvc_fl4 移植组件按上游 MIT 声明分发；
+  第三方滤镜数据适用各自条款。
+  取用：滤镜数据来源、FD_* 协议与 ZVLOOK01 格式。
+
+- dino2048/zv-e10-toolkit
+  https://github.com/dino2048/zv-e10-toolkit
+  MIT
+  取用：电脑端 USB Service Mode 依赖；由 setup.ps1 单独安装，不随本仓库提交。
+
+- ma1co/Sony-PMCA-RE
+  https://github.com/ma1co/Sony-PMCA-RE
+  MIT
+  取用：USB 服务协议依赖；由 zv-e10-toolkit 的子模块安装。
+
+- waisiwei17/sony-a7c-open-plugin
+  https://github.com/waisiwei17/sony-a7c-open-plugin
+  PolyForm Noncommercial 1.0.0
+  本仓库仅提供数据选项说明与官方入口，不附带、不提取、不再分发其预编译二进制。
+
+滤镜数据的上游参考与署名：
+
+- Film looks by Glass Works, used under CC BY 4.0
+  https://glass-works.ai/
+- Kodak 2383 以 Luttie Kodak 2383 Print 为拟合参考
+  https://luttie.app/luts/kodak-2383
+- Leica M9 Standard / M9 Embedded / M10-R Standard 的拟合参考来自
+  Erlla 的 Sony A7 IV 滤镜库
+  https://github.com/Erlla/sony-a7m4-custom-firmware
+- 理光 GR III 与部分徕卡风格以 Adobe Camera Matching 配置文件为拟合参考。
+
+Sony、α7C、ILCE-7C 是 Sony Corporation 的商标。
+本项目与 Sony 无关，未获其授权或认可。

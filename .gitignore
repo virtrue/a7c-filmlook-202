@@ -1,0 +1,8 @@
+.venv/
+vendor/python/
+__pycache__/
+*.pyc
+logs/
+live-logs/
+data/options/w17-retuned-18.bin
+data/options/*.local.bin
