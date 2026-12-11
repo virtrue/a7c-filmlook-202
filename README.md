@@ -44,7 +44,7 @@ B 的上游项目明确限制再分发其预编译二进制，因此本仓库不
 - 保留两套可选滤镜数据，并把跨固件移植方法作为研究文档公开。
 - 不把其他项目的持久化启动壳、SD 插件框架或闭源二进制打包进来。
 
-更详细的上游对比和固件研究见 [`docs/UPSTREAMS.md`](docs/UPSTREAMS.md) 与 [`docs/research/`](docs/research/)。
+更详细的上游对比和固件研究见 [`docs/UPSTREAMS.md`](docs/UPSTREAMS.md) 与 [`docs/research/`](docs/research/)。其中 [`CROSS-FIRMWARE-PORTING.md`](docs/research/CROSS-FIRMWARE-PORTING.md) 完整说明了跨固件版本兼容如何做，包括文件提取、字节比较、hook 签名扫描、payload 重定位和分级实机验证。
 
 ## 先知道风险
 

@@ -1,0 +1,12 @@
+{
+  "base_va": "0x635c6000",
+  "signatures": {
+    "coord_v1": "00f0aafb28462146bde87040",
+    "grid_adapter": "38b50c46054650b101f19901",
+    "ec_gamma_v2": "dff83034ea5813780992002b",
+    "ec_return_v2": "404627b0bde8f08f",
+    "style_copy_v2": "84f82c10080a84f82d00080c",
+    "fl24_reader_v2": "03f0abfb8f4b7c44e458a346",
+    "fl24_coord_v2": "70b505460c461af501fc2846"
+  }
+}

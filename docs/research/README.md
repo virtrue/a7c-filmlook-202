@@ -2,6 +2,7 @@
 
 这里保存与 A7C FW2.02 兼容性和跨版本移植相关的证据与评估。内容偏技术，面向维护者和逆向研究者；普通使用请先看根目录 README。
 
+- [`CROSS-FIRMWARE-PORTING.md`](CROSS-FIRMWARE-PORTING.md)：跨固件移植的完整可复现流程，含提取、比较、签名扫描、payload 重定位和分级验证
 - [`FW202-PORT-NOTES.md`](FW202-PORT-NOTES.md)：FW2.02 为什么需要独立移植，以及可复用的方法
 - [`FIRMWARE-DIFF-AUDIT.md`](FIRMWARE-DIFF-AUDIT.md)：FW2.02 与 FW2.03 关键固件文件的字节级比较
 - [`FW202-LIVE-VALIDATION.md`](FW202-LIVE-VALIDATION.md)：分级实机验证、数据指纹和复位证据
