@@ -20,9 +20,9 @@
 | 选项 | 风格 | 如何获得 |
 |---|---|---|
 | **A. 原版 18 档** | 保留上游拟合结果，相对克制、自然 | 已随仓库提供，默认使用 |
-| **B. 作者重调 18 档** | 针对 A7C 实拍重调，饱和度、对比和 3D 网格更强烈 | 按上游许可要求，由用户自行准备本地文件 |
+| **B. 作者重调 18 档** | 针对 A7C 实拍重调，饱和度、对比和 3D 网格更强烈 | 按上游许可要求，由用户自行准备本地文件；上游项目：[`waisiwei17/sony-a7c-open-plugin`](https://github.com/waisiwei17/sony-a7c-open-plugin) |
 
-B 的上游项目明确限制再分发其预编译二进制，因此本仓库不附带 B 的数据，也不提供提取/重打包工具。准备方法见 [`data/options/README.md`](data/options/README.md)。
+B 的上游项目 [`waisiwei17/sony-a7c-open-plugin`](https://github.com/waisiwei17/sony-a7c-open-plugin) 明确限制再分发其预编译二进制，因此本仓库不附带 B 的数据，也不提供提取/重打包工具。准备方法见 [`data/options/README.md`](data/options/README.md)。
 
 ## 和其他项目的关系
 

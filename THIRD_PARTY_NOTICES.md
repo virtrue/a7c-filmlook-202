@@ -12,7 +12,7 @@
 | FD_* 协议、ZVLOOK01 格式、滤镜数据来源 | `dino2048/ZV-E10-Custom-LUT` | 项目代码 GPL-3.0；早期 zvc_fl4 组件 MIT；第三方数据各自条款 | 仅使用格式、协议和数据，不并入 GPL 源码 |
 | USB Service Mode 依赖 | `dino2048/zv-e10-toolkit` | MIT | `setup.ps1` 单独克隆，不提交到本仓库 |
 | Sony USB 协议依赖 | `ma1co/Sony-PMCA-RE` | MIT | 作为 zv-e10-toolkit 子模块安装 |
-| 作者重调 18 档 | `waisiwei17/sony-a7c-open-plugin` | PolyForm Noncommercial 1.0.0，另有禁止未经许可再分发预编译二进制的 NOTICE | **不随仓库分发**；仅提供选项说明和官方入口 |
+| 作者重调 18 档 | [`waisiwei17/sony-a7c-open-plugin`](https://github.com/waisiwei17/sony-a7c-open-plugin) | PolyForm Noncommercial 1.0.0，另有禁止未经许可再分发预编译二进制的 NOTICE | **不随仓库分发**；仅提供选项说明和官方入口 |
 
 ## Required Notice
 

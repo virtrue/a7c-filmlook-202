@@ -15,7 +15,7 @@
 
 期望文件名：`w17-retuned-18.bin`
 
-- 来源：`waisiwei17/sony-a7c-open-plugin`
+- 来源：[`waisiwei17/sony-a7c-open-plugin`](https://github.com/waisiwei17/sony-a7c-open-plugin)
 - 特点：针对 A7C 实拍重调，饱和度、对比度和 3D 网格更强烈
 - 本仓库**不附带该文件，也不提供提取或重打包工具**
 - 原因：上游 `NOTICE` 明确禁止未经书面许可再分发其预编译二进制。请从上游项目获取官方说明；如需使用重调版，请自行在符合上游条款的前提下准备文件。
