@@ -1,6 +1,8 @@
-# A7C Look Lab
+# A7C FilmLook FW2.02
 
-给 **Sony ILCE-7C 一代（FW 2.02）** 使用的非官方胶片滤镜工具。
+给 **Sony ILCE-7C 一代（FW 2.02）** 使用的非官方机内胶片滤镜工具。
+
+名字里的 `FW2.02` 不是装饰：本项目专门针对 2.02 的固件布局完成移植和实机验证。目前社区其他项目主要面向 2.00 或 2.03，2.02 是这里独立支持的一档。
 
 它把一套社区滤镜装进相机，让你在拍摄界面里通过浮层选择不同风格。功能注入只发生在内存中，**不会开机自动启动，也不改相机系统分区**。
 
@@ -21,6 +23,28 @@
 | **B. 作者重调 18 档** | 针对 A7C 实拍重调，饱和度、对比和 3D 网格更强烈 | 按上游许可要求，由用户自行准备本地文件 |
 
 B 的上游项目明确限制再分发其预编译二进制，因此本仓库不附带 B 的数据，也不提供提取/重打包工具。准备方法见 [`data/options/README.md`](data/options/README.md)。
+
+## 和其他项目的关系
+
+这条技术路线来自同一个社区生态，本项目不是另起一套格式，而是把其中适合 **A7C FW2.02** 的部分整理成一条独立、可复现的安装路径。
+
+| 项目 | 面向固件 / 机型 | 与本项目的关系 |
+|---|---|---|
+| [`a7c-look-picker`](https://github.com/harrisonzhenghanyu-web/a7c-look-picker) | A7C FW2.00 | 本项目的直接基础：v3 loader、浮层和原版 18 档数据来自这里 |
+| [`a7c-203-look-kit`](https://github.com/huannanfeng/a7c-203-look-kit) | A7C FW2.03 | 内核模块和注入工具的基础来源；本项目将其移植到 FW2.02 |
+| [`sony-a7c-open-plugin`](https://github.com/waisiwei17/sony-a7c-open-plugin) | A7C FW2.00 | 重调滤镜和插件化体验的来源；本项目仅支持其数据选项，不复用其持久化启动框架 |
+| [`ZV-E10-Custom-LUT`](https://github.com/dino2048/ZV-E10-Custom-LUT) | ZV-E10 FW2.02 / 2.03 | 滤镜数据、`zvc_fl4` 和 `ZVLOOK01` 协议的上游 |
+
+**一致点**：大家都使用同一套 `zvc_fl4` 成像钩子、`FD_*` 控制协议、`ZVLOOK01` 滤镜包和 Sony widget 浮层。
+
+**不同点**：
+
+- 本项目只针对 **A7C FW2.02**，不声称兼容 2.00 或 2.03。
+- 采用手动分级注入，功能留在 RAM，不开机自启。
+- 保留两套可选滤镜数据，并把跨固件移植方法作为研究文档公开。
+- 不把其他项目的持久化启动壳、SD 插件框架或闭源二进制打包进来。
+
+更详细的上游对比和固件研究见 [`docs/UPSTREAMS.md`](docs/UPSTREAMS.md) 与 [`docs/research/`](docs/research/)。
 
 ## 先知道风险
 
